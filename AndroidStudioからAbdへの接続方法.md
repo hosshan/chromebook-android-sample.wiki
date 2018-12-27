@@ -36,11 +36,28 @@ ADB デバッグを有効にするには、次のステップを実行します�
 
 Linuxの `ターミナル` アプリを起動。
 
-
-
 ```
 {username}@penguin adb kill-server
 {username}@penguin adb connect 100.115.92.2:5555
+```
+
+このIP情報はどこから分かるか？
+ChromeOS情報のchronosユーザーのターミナル上で、「 **ip -4 a** 」をうつ
+
+```
+chronos@localhost / $ ip -4 a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+2: arcbr0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    inet 100.115.92.1/30 brd 100.115.92.3 scope global arcbr0
+       valid_lft forever preferred_lft forever
+3: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    inet 192.168.128.100/24 brd 192.168.128.255 scope global wlan0
+       valid_lft forever preferred_lft forever
+6: vmtap0: <BROADCAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UNKNOWN group default qlen 1000
+    inet 100.115.92.5/30 brd 100.115.92.7 scope global vmtap0
+       valid_lft forever preferred_lft forever
 ```
 
 ChromeBook端末内からのadb接続をしたい場合、インターネットから使用したい
