@@ -1,5 +1,3 @@
-ChromebookでのAndroid開発について
-
 ## Codelabs
 
 ### [ChromeOS Resizing](https://codelabs.developers.google.com/codelabs/chromeos-resizing/index.html?index=..%2F..index#0)
