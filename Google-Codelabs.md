@@ -13,6 +13,8 @@
     - Right Click
         - Activity, Fragment : registerForContextMenu
         - View : View.setOnContextClickListener
+    - Tooltip
+        - Show help when longpressed view.
 
 #### 作成したもの
 
