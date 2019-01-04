@@ -11,6 +11,8 @@
         - dispatchKeyShortcutEventを使用する
         - hasModifiersで同時押しを検知する。shit + ctrlなどは、or演算
     - Right Click
+        - Activity, Fragment : registerForContextMenu
+        - View : View.setOnContextClickListener
 
 #### 作成したもの
 
