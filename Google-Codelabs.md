@@ -6,7 +6,11 @@
     - Enter key
     - Arrow keys
     - Selected Item Highlight Color
+        - selecter-listがうまくきかない。。。
     - Ctrl- Based Shortcuts
+        - dispatchKeyShortcutEventを使用する
+        - hasModifiersで同時押しを検知する。shit + ctrlなどは、or演算
+    - Right Click
 
 #### 作成したもの
 
