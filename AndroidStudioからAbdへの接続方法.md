@@ -60,10 +60,4 @@ chronos@localhost / $ ip -4 a
        valid_lft forever preferred_lft forever
 ```
 
-ChromeBook端末内からのadb接続をしたい場合、インターネットから使用したい
-
----
-
-接続できない。
-
-Wifiの問題？
+Wifiに接続ができていないと、ローカルのadbも接続ができないことに注意。
