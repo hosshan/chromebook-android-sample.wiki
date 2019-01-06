@@ -5,7 +5,7 @@
         - ViewModelを使用したState管理。ViewModelとLiveDataを使用して簡単にデータ管理ができるという話。
     - State(SavedInstanceState)
         - ViewModelを使用できない場合、savedInstanceStateで処理してねという話。
-        - 
+        - 値の格納と、呼び出しの順番などいろいろと辛いことが多いのでできれば使いたくない。。。
 - Adapt to different window size
 
 ## [Optimized for ChromeOS](https://codelabs.developers.google.com/codelabs/optimized-for-chromeos/index.html?index=..%2F..index#0)
