@@ -16,6 +16,9 @@
         - [ConstraintLayoutStates](https://riggaroo.co.za/constraintlayout-constraintlayoutstates/)を使用したアニメーション
         - 使用可能なのは、ConstraintLayoutのv2.0から
         - ActivityのonConfigurationChangedを検知してゴリゴリやる必要ある
+    - Popup Window
+        - DisplayMetricsの話：
+            - "Resources.getSystem().displayMetrics" だとダメ。resources.displayMetricsを使用する。（あとで調べる）
 
 ## [Optimized for ChromeOS](https://codelabs.developers.google.com/codelabs/optimized-for-chromeos/index.html?index=..%2F..index#0)
 
