@@ -15,6 +15,11 @@
         - View : View.setOnContextClickListener
     - Tooltip
         - Show help when longpressed view.
+- Drag and Drop
+    - Mouse Hover Effect
+    - Drop Support
+    - Drag Support
+        - アプリ内のドラッグアンドドロップサポートしかなかった。他のアプリへのDragのサポートはどうすればいいかを別途調べる
 
 #### 作成したもの
 
