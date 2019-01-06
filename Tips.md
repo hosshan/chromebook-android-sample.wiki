@@ -11,6 +11,12 @@
 1. ターミナルアイコンを右クリック
 1. `新しいウィンドウ` を選択
 
-## Terminalに言語選択を日本語にして遷移するとバグる
+## [AndroidStudio] Terminalに言語選択を日本語にして遷移するとバグる
 
 - TBD：解決策ほしい
+
+## [AndroidStudio] File Copyができない
+
+- TBD：Cmd+Vが効かない問題
+
+## [AndroidStudio] Open in File Managerが使えない
