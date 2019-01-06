@@ -12,6 +12,9 @@
         - Phone in landscape (layout-land/activity_main.xml)
         - Tablet in portrait (layout-w600dp/activity_main.xml)
         - Tablet in landscape (layout-w800dp-land/activity_main.xml)
+    - LayoutChange animation
+        - [ConstraintLayoutStates](https://riggaroo.co.za/constraintlayout-constraintlayoutstates/)を使用したアニメーション
+        - ActivityのonConfigurationChangedを検知してゴリゴリやる必要ある
 
 ## [Optimized for ChromeOS](https://codelabs.developers.google.com/codelabs/optimized-for-chromeos/index.html?index=..%2F..index#0)
 
