@@ -7,6 +7,11 @@
         - ViewModelを使用できない場合、savedInstanceStateで処理してねという話。
         - 値の格納と、呼び出しの順番などいろいろと辛いことが多いのでできれば使いたくない。。。
 - Adapt to different window size
+    - MultipleLayouts
+        - Phone in portrait (layout/activity_main.xml)
+        - Phone in landscape (layout-land/activity_main.xml)
+        - Tablet in portrait (layout-w600dp/activity_main.xml)
+        - Tablet in landscape (layout-w800dp-land/activity_main.xml)
 
 ## [Optimized for ChromeOS](https://codelabs.developers.google.com/codelabs/optimized-for-chromeos/index.html?index=..%2F..index#0)
 
