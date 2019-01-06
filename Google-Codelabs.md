@@ -20,6 +20,10 @@
     - Drop Support
     - Drag Support
         - アプリ内のドラッグアンドドロップサポートしかなかった。他のアプリへのDragのサポートはどうすればいいかを別途調べる
+- Preserve state with Architecture Components
+  - Lifecycleの話
+  - ViewMode
+  - LiveData
 
 #### 作成したもの
 
