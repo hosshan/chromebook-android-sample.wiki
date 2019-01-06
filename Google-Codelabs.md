@@ -1,6 +1,10 @@
 ## [ChromeOS Resizing](https://codelabs.developers.google.com/codelabs/chromeos-resizing/index.html?index=..%2F..index#0)
 
 - Manage State
+    - State(ViewModel)
+        - ViewModelを使用したState管理。ViewModelとLiveDataを使用して簡単にデータ管理ができるという話。
+    - State(SavedInstanceState)
+        - ViewModelを使用できない場合、savedInstanceStateで処理してねという話。
 - Adapt to different window size
 
 ## [Optimized for ChromeOS](https://codelabs.developers.google.com/codelabs/optimized-for-chromeos/index.html?index=..%2F..index#0)
