@@ -1,6 +1,7 @@
 ## [ChromeOS Resizing](https://codelabs.developers.google.com/codelabs/chromeos-resizing/index.html?index=..%2F..index#0)
 
-
+- Manage State
+- Adapt to different window size
 
 ## [Optimized for ChromeOS](https://codelabs.developers.google.com/codelabs/optimized-for-chromeos/index.html?index=..%2F..index#0)
 
