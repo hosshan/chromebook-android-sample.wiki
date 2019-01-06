@@ -21,9 +21,10 @@
     - Drag Support
         - アプリ内のドラッグアンドドロップサポートしかなかった。他のアプリへのDragのサポートはどうすればいいかを別途調べる
 - Preserve state with Architecture Components
-  - Lifecycleの話
-  - ViewMode
-  - LiveData
+    - Lifecycleの話、画面リサイズ時の値保持の話
+       - デバッグメニューでリサイズ設定をオンにしないと行けない話をここにいれる
+    - ViewMode
+    - LiveData
 
 #### 作成したもの
 
