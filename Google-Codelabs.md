@@ -19,6 +19,13 @@
     - Popup Window
         - DisplayMetricsの話：
             - "Resources.getSystem().displayMetrics" だとダメ。resources.displayMetricsを使用する。（あとで調べる）
+        - DialogとToastではどのような表示になるのか実験してみたた。それぞれ興味深い結果になったので、まとめる。
+
+|      | リサイズ対応 | その他 |
+|:-----|:----------:|:-----:|
+| PupupWindow | ☓ | 表示後のサイズ変更は自分で行う必要がある |
+| Toast | △ | 端末の画面を基準として、表示が行われる。固定サイズ |
+| Dialog | ○ | 画面内に表示され、リサイズにもしっかりと追従する |
 
 ## [Optimized for ChromeOS](https://codelabs.developers.google.com/codelabs/optimized-for-chromeos/index.html?index=..%2F..index#0)
 
