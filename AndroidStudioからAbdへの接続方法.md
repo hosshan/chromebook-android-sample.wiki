@@ -6,9 +6,10 @@ AndroidStudioから、ローカルのChromeBookでのアプリ実行は、WiFi�
 - ファイアウォールの設定
 - Android設定の開発者モード化
 - ADBデバッグの許可
-- adb-connect
+- 端末のAndroidStudioからの接続
+- 他PCのAndroidStudioからの接続
+    - ChromeBookのIPアドレスの確認
 - AndroidStudioでの確認
-- ChromeBookのIPアドレスの確認
 
 ## ファイアウォール設定
 
@@ -32,7 +33,7 @@ ADB デバッグを有効にするには、次のステップを実行します�
 1. ウィンドウの左上部にある矢印をクリックして、メインの [Settings] 画面に戻ります。
 1. 新しい [Developer options] アイテムをクリックし、[ADB debugging] をアクティブにし、[OK] をクリックして、ADB デバッグを有効にします。
 
-## Adbコマンドでの接続確認
+## 端末のAndroidStudioからの接続
 
 Linuxの `ターミナル` アプリを起動。
 
@@ -49,8 +50,11 @@ function connect_adb() {
 }
 ```
 
-このIP情報はどこから分かるか？
-ChromeOS情報のchronosユーザーのターミナル上で、「 **ip -4 a** 」をうつ
+## 他PCのAndroidStudioからの接続
+
+### ChromebookのIPを確認する
+
+ChromeOS情報のchronosユーザーのターミナル（`ctrl+alt+T` + shell）上で、「 **ip -4 a** 」と入力。
 
 ```
 chronos@localhost / $ ip -4 a
@@ -68,4 +72,10 @@ chronos@localhost / $ ip -4 a
        valid_lft forever preferred_lft forever
 ```
 
-Wifiに接続ができていないと、ローカルのadbも接続ができないことに注意。
+一番下の、vmtap0のIPの**5555**番ポートで別のPCから `adb connect` できる。
+
+```
+$adb connect 192.168.0.32:5555
+```
+
+あとは、いつも通り起動確認のダイアログがでるのでOKをクリックする
