@@ -9,7 +9,7 @@ AndroidStudioから、ローカルのChromeBookでのアプリ実行は、WiFi�
 - 端末のAndroidStudioからの接続
 - 他PCのAndroidStudioからの接続
     - ChromeBookのIPアドレスの確認
-- AndroidStudioでの確認
+    - AndroidStudioでの確認
 
 ## ファイアウォール設定
 
@@ -52,6 +52,8 @@ function connect_adb() {
 
 ## 他PCのAndroidStudioからの接続
 
+別のPCから、ChromebookにUSB接続してAndroidStudioでデバイス確認を行うと `100.115.92.2:5555` が表示されるがそれは外部PCからは接続できないので注意。
+
 ### ChromebookのIPを確認する
 
 ChromeOS情報のchronosユーザーのターミナル（`ctrl+alt+T` + shell）上で、「 **ip -4 a** 」と入力。
@@ -78,4 +80,5 @@ chronos@localhost / $ ip -4 a
 $adb connect 192.168.0.32:5555
 ```
 
-あとは、いつも通り起動確認のダイアログがでるのでOKをクリックする
+あとは、いつも通り起動確認のダイアログがでるのでOKをクリックする。
+
