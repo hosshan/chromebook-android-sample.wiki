@@ -1,15 +1,17 @@
-AndroidStudioから、ローカルのChromeBookでのアプリ実行は、WiFi経由でのADBデバッグを行う。
+外部PCからChromebookに対して、adb接続してアプリをインストールしデバッグする方法です。
+初期の状態は、ノーマルモードとなっており外部のPCからのファイル書き込みや、通信などなにもできない状況です。
 
-必要なことは、
+## 主な手順
 
 - ChromeOSの開発者モード化
 - ファイアウォールの設定
+- GooglePlayの利用規約に同意
 - Android設定の開発者モード化
 - ADBデバッグの許可
-- 端末のAndroidStudioからの接続
-- 他PCのAndroidStudioからの接続
+- 外部PCのAndroidStudioからの接続
     - ChromeBookのIPアドレスの確認
     - AndroidStudioでの確認
+- 端末のAndroidStudioからの接続
 
 ## ChromeOSの開発者モード化
 
@@ -35,24 +37,7 @@ ADB デバッグを有効にするには、次のステップを実行します�
 1. ウィンドウの左上部にある矢印をクリックして、メインの [Settings] 画面に戻ります。
 1. 新しい [Developer options] アイテムをクリックし、[ADB debugging] をアクティブにし、[OK] をクリックして、ADB デバッグを有効にします。
 
-## 端末のAndroidStudioからの接続
-
-Linuxの `ターミナル` アプリを起動。
-
-```
-{username}@penguin adb kill-server
-{username}@penguin connect_adb
-```
-
-`connect_adb` は、AndroidStudioのインストール時に.bashrcに、以下のように登録されている関数。
-
-```
-function connect_adb() {
-    adb connect 100.115.92.2:5555
-}
-```
-
-## 他PCのAndroidStudioからの接続
+## 外部PCのAndroidStudioからの接続
 
 別のPCから、ChromebookにUSB接続してAndroidStudioでデバイス確認を行うと `100.115.92.2:5555` が表示されるがそれは外部PCからは接続できないので注意。
 
