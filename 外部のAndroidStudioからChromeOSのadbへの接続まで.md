@@ -11,6 +11,8 @@ AndroidStudioから、ローカルのChromeBookでのアプリ実行は、WiFi�
     - ChromeBookのIPアドレスの確認
     - AndroidStudioでの確認
 
+## ChromeOSの開発者モード化
+
 ## ファイアウォール設定
 
 1. Chromeブラウザ上で、 **Ctrl+Alt+T** を押してChrome OS端末を起動する
