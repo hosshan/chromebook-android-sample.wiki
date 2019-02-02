@@ -12,6 +12,8 @@
 
 ## Linuxの有効化
 
+参考サイト：https://developer.android.com/topic/arc/studio
+
 ## AndroidStudioのインストール 
 
 ChromeOSでのAndroidStudioのインストール
