@@ -77,3 +77,6 @@ $adb connect 192.168.0.32:5555
 
 あとは、いつも通り起動確認のダイアログがでるのでOKをクリックする。
 
+## ChromeOS エミュレーターでのデバッグ方法
+
+参考サイト：https://developer.android.com/topic/arc/emulator?hl=ja
