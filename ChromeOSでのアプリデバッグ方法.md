@@ -11,9 +11,10 @@
 - 外部PCのAndroidStudioからの接続
     - ChromeBookのIPアドレスの確認
     - AndroidStudioでの確認
-- 端末のAndroidStudioからの接続
 
 ## ChromeOSの開発者モード化
+
+
 
 ## ファイアウォール設定
 
