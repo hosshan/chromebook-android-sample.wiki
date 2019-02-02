@@ -32,15 +32,8 @@ https://www.chromium.org/chromium-os/poking-around-your-chrome-os-device
 
 ### ノーマルモードへの切り替え方法
 
-## ファイアウォール設定
-
-1. Chromeブラウザ上で、 **Ctrl+Alt+T** を押してChrome OS端末を起動する
-1. 「 **shell** 」と入力して、bash コマンドシェルを開始する
-
-```
-crosh> shell
-chronos@localhost / $
-```
+再起動後、**Spaceキー** を押して起動します。
+ノーマルモードへの切り替え時もデータが消えるため、注意してください。
 
 ## Android設定の開発者モード化
 
