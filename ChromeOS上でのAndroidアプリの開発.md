@@ -1,3 +1,15 @@
+## 主な手順
+
+- ChromeOSの開発者モード化
+- ファイアウォールの設定
+- GooglePlayの利用規約に同意
+- Android設定の開発者モード化
+- ADBデバッグの許可
+- （↑までは、[ChromeOSでのアプリデバッグ方法](https://github.com/Reyurnible/chromebook-android-sample/wiki/ChromeOS%E3%81%A7%E3%81%AE%E3%82%A2%E3%83%97%E3%83%AA%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E6%96%B9%E6%B3%95)を参照）
+- Linuxの有効化
+- AndroidStudioのインストール
+- 端末のAndroidStudioからの接続
+
 ChromeOSでのAndroidStudioのインストール
 
 AndroidStudioの起動
