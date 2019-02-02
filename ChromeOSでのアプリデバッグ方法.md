@@ -18,8 +18,7 @@
 また、ノーマルモードに戻す際にも同じく*端末が再起動し、端末上のすべてのデータが消えます。*
 PC内にあるデータは、GoogleDriveなどにしっかりと保存しておきましょう。
 
-公式の手順：
-https://www.chromium.org/chromium-os/poking-around-your-chrome-os-device
+参考サイト：https://www.chromium.org/chromium-os/poking-around-your-chrome-os-device
 
 
 ### リカバリーモード
