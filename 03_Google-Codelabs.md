@@ -55,4 +55,4 @@
 
 ### 作成したもの
 
-- [TODO] めんどくさいFocus指定をConstraintLayoutの指定から自動で行うFocusGroup： https://gist.github.com/Reyurnible/a93d6d1c563837e52b52300449d8b2d5
+- めんどくさいFocus指定をConstraintLayoutの指定から自動で行うFocusGroup： https://gist.github.com/Reyurnible/a93d6d1c563837e52b52300449d8b2d5
