@@ -10,6 +10,10 @@
 - AndroidStudioのインストール
 - 端末のAndroidStudioからの接続
 
+## Linuxの有効化
+
+## AndroidStudioのインストール 
+
 ChromeOSでのAndroidStudioのインストール
 
 AndroidStudioの起動
