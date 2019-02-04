@@ -29,7 +29,7 @@
 
 ## [Optimized for ChromeOS](https://codelabs.developers.google.com/codelabs/optimized-for-chromeos/index.html?index=..%2F..index#0)
 
-- **Handle keyboard input including**
+- Handle keyboard input including
     - Enter key
     - Arrow keys
     - Selected Item Highlight Color
@@ -37,11 +37,11 @@
     - Ctrl- Based Shortcuts
         - dispatchKeyShortcutEventを使用する
         - hasModifiersで同時押しを検知する。shit + ctrlなどは、or演算
-    - Right Click
-        - Activity, Fragment : registerForContextMenu
-        - View : View.setOnContextClickListener
-    - Tooltip
-        - Show help when longpressed view.
+- Right Click
+    - Activity, Fragment : registerForContextMenu
+    - View : View.setOnContextClickListener
+- Tooltip
+    - Show help when longpressed view.
 - Drag and Drop
     - Mouse Hover Effect
     - Drop Support
