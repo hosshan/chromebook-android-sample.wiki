@@ -1,18 +1,8 @@
-## ChromeOS向けAndroidアプリの開発
+Chromebook向けのAndroidアプリの開発と、ChromebookでのAndroidアプリの開発についてまとています。
+それぞれ、主にCodelabsや参考サイトをまとめた内容となります。
 
-|      | 開発者モードON |  |
-|:-----|:-----|:-----|
-| 外部からのADB接続 |  ||
-| Linuxの起動 |  ||
-
-開発者モードONにしたらできること
-
-- Ctrl + Alt + Tでcroshからshell立ち上げを行うことによって、端末の設定を変更することができる
-- ファイアウォールの設定
-
-## ステップ
-
-- 最初のビルドまで
-  - [ChromeBookの開発者モードON](https://www.chromium.org/chromium-os/poking-around-your-chrome-os-device)
-  - AndroidStudioのインストール
-  - 
+* 01_ChromeOSのアプリデバッグ方法
+* 02_ChromeOS上でのAndroidアプリの開発
+* 03_Google Codelabs
+* 04_ウィンドウ・レイアウトサポート
+* 05_入力サポート
