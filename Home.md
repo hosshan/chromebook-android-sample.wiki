@@ -41,3 +41,8 @@ Androidアプリ -> ChromeOSに合わせている部分
 ## ChromeOSでのAndroidアプリのデバッグについて
 
 ![デバッグ全体像](https://github.com/Reyurnible/chromebook-android-sample/blob/master/images/debug_all.png)
+
+以下で説明
+
+- 01_ChromeOSのアプリデバッグ方法
+- 02_ChromeOS上でのAndroidアプリの開発
