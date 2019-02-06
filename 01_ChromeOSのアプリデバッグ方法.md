@@ -1,3 +1,9 @@
+# ChromeOS エミュレーターでのデバッグについて
+
+参考サイト：https://developer.android.com/topic/arc/emulator?hl=ja
+
+# 別PCからのDebugについて
+
 外部PCからChromebookに対して、adb接続してアプリをインストールしデバッグする方法です。
 初期の状態は、ノーマルモードとなっており外部のPCからのファイル書き込みや、通信などなにもできない状況です。
 
