@@ -32,3 +32,8 @@ ChromeOS -> Androidアプリに合わせている部分
 Androidアプリ -> ChromeOSに合わせている部分
 
 ![Android->ChromeOS](https://github.com/Reyurnible/chromebook-android-sample/blob/master/images/android_to_chromeos.png)
+
+以下のページで、ChromeOS独自の対応について説明
+
+* 04_ウィンドウ・レイアウトサポート
+* 05_入力サポート
