@@ -1,7 +1,7 @@
 Chromebook向けのAndroidアプリの開発と、ChromebookでのAndroidアプリの開発についてまとています。
 それぞれ、主にCodelabsや参考サイトをまとめた内容となります。
 
-# Index
+## Index
 
 * 01_ChromeOSのアプリデバッグ方法
 * 02_ChromeOS上でのAndroidアプリの開発
@@ -37,3 +37,7 @@ Androidアプリ -> ChromeOSに合わせている部分
 
 * 04_ウィンドウ・レイアウトサポート
 * 05_入力サポート
+
+## ChromeOSでのAndroidアプリのデバッグについて
+
+![デバッグ全体像](https://github.com/Reyurnible/chromebook-android-sample/blob/master/images/debug_all.png)
