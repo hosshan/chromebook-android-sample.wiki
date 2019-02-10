@@ -1,5 +1,7 @@
 # ChromeOS エミュレーターでのデバッグについて
 
+![chromeos emulator](https://github.com/Reyurnible/chromebook-android-sample/blob/master/images/chromeos-emulator.png)
+
 参考サイト：https://developer.android.com/topic/arc/emulator?hl=ja
 
 # 別PCからのDebugについて
