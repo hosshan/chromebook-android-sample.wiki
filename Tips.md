@@ -17,7 +17,15 @@ AndroidStudioをインストールしたタイミングで、 `.bashrc` に `con
 
 ## [AndroidStudio] Terminalに言語選択を日本語にして遷移するとバグる
 
-- TBD：解決策ほしい
+LinuxOS(Debian)の日本語化を行う必要がある。
+https://www.linux-setting.tokyo/2020/09/chrome-os-linux-chrome-os.html
+
+```
+sudo apt install task-japanese fonts-noto-cjk
+
+sudo dpkg-reconfigure locales
+```
+
 
 ## [AndroidStudio] File Copyができない
 
