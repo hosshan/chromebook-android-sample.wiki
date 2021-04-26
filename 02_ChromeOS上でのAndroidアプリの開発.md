@@ -1,3 +1,12 @@
+# 公式にAndroid開発サポート後のやりかた（推奨）
+
+ChromeOSを開発者モードにし、セキュリティなどのリスクを追わなくてもAndroidStudioのインストールなどの開発環境の構築ができるようになりました。
+詳しくは、下記の公式ページを参照
+
+https://developer.android.com/topic/arc/development-environment?hl=ja
+
+# 公式にAndroid開発サポートをする前のやり方
+
 ## 主な手順
 
 - ChromeOSの開発者モード化
